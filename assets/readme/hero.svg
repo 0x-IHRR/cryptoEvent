@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img">
+  <title>交易所活动榜</title>
+  <desc>一张只留下核对过的活动的清单。</desc>
+  <rect width="1200" height="460" rx="28" fill="#eef4f8"/>
+  <g transform="translate(730,100)">
+      <rect x="20" y="24" width="330" height="280" rx="18" fill="#ffffff"/>
+      <rect x="48" y="60" width="180" height="18" rx="6" fill="#123a63"/>
+      <rect x="250" y="58" width="70" height="22" rx="8" fill="#f08a24"/>
+      <rect x="48" y="110" width="220" height="14" rx="6" fill="#d5e1ea"/>
+      <rect x="48" y="150" width="200" height="14" rx="6" fill="#d5e1ea"/>
+      <rect x="48" y="190" width="160" height="14" rx="6" fill="#d5e1ea"/>
+      <text x="48" y="260" fill="#4d6478" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22">读不到时间就标待核实</text>
+    </g>
+  <text x="72" y="168" fill="#123a63" font-family="ui-sans-serif, system-ui, sans-serif" font-size="52" font-weight="700">活动榜</text>
+  <text x="72" y="230" fill="#4d6478" font-family="ui-sans-serif, system-ui, sans-serif" font-size="26">只放人工核对过的，或从官方页面成功读到的活动。</text>
+  <rect x="72" y="268" width="84" height="8" rx="4" fill="#f08a24"/>
+</svg>
